@@ -19,7 +19,7 @@ class OpenAiClient:
                     {"role": "user", "content": user_message}
                 ]
             )
-            return response.choices[0].message.content
+            return response.choices[0].message.content if response.choices else "Немає відповіді"
         except OpenAIError as e:
             print(e)
 
