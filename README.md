@@ -74,14 +74,14 @@
 ## 📂 Структура проєкту
 ```
 project/
-│── main.py                 # головний файл бота
-│── config.py               # токени Telegram і OpenAI
+│── bot.py                  # головний файл бота
+│── config.py               # налаштування Telegram і OpenAI
 │── openapi_client.py       # обгортка для OpenAI API
 │── utils.py                # допоміжні функції
 │── requirements.txt        # залежності
 │── README.md               # документація
 │── .gitignore              # виключення
-│── openai-token.txt        # токен OpenAI (не в репозиторії)
+│── .env                    # токен OpenAI (не в репозиторії)
 └── resources/
     └── images/
         ├── main.jpg
@@ -89,6 +89,7 @@ project/
         ├── gpt.jpg
         ├── talk.jpg
         └── quiz.jpg
+        
 ```
 
 ---
